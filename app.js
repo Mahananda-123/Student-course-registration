@@ -14,7 +14,7 @@ app.use(express.urlencoded({ extended: true }));
 app.use(express.static(path.join(__dirname, "public")));
 
 // Connect to MongoDB
-mongoose.connect("mongodb://127.0.0.1:27017/studentDB", {
+mongoose.connect("mongodb://127.0.0.1:27017/students", {
   useNewUrlParser: true,
   useUnifiedTopology: true,
 })
